@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "91e4acb5fca0e779",
+        "id": "af8d6df0fbc4b11e",
         "type": "tabs",
         "children": [
           {
-            "id": "822b0d9ebc1408a3",
+            "id": "6a7765fea027a248",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -188,8 +188,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "822b0d9ebc1408a3",
+  "active": "6b6218ec0c843f64",
   "lastOpenFiles": [
+    "Diffusion Interpolation Code.md",
+    "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
     "Attachments/Pasted image 20261117211516.png",
     "Attachments/Pasted image 20261117211512.png",
     "Attachments/Pasted image 20261117211301.png",
@@ -199,7 +201,6 @@
     "Attachments/Pasted image 20261116234510.png",
     "Attachments/Pasted image 20261116231603.png",
     "Fluid Simulation For Computer Graphics/METADATA.md",
-    "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
     "Fluid Simulation For Computer Graphics/Chapter 2 - Overview of Numerical Simulation.md",
     "Attachments/Pasted image 20261115171218.png",
     "Templates/Book Template.md",

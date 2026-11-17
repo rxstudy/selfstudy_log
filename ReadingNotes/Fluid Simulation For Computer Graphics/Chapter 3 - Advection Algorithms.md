@@ -18,9 +18,9 @@ The interpolation here is averaging which smooth out sharp features (**diffusing
 
 Using **Backward error analysis**,  in 1D case,  we have
 $$ \frac{\partial q}{\partial t} + u \frac{\partial q }{\partial x} = 0 \qquad \Rightarrow \qquad q^{n+1}_i = \frac{\Delta t u}{\Delta x} q_{i-1}^n + (1 - \frac{\Delta t u}{\Delta x}) q^n_i = q^n_i - \Delta t u \frac{q^n_i - q^n_{i-1}}{\Delta x} $$
-We substitute in the Taylor expansion of $q^n_{i-1} = q^n_i -  (\partial_x q)^n_i \Delta x + (\partial^2_x q)^n_i \Delta x^2 / 2 + O(\Delta x^3)$
-We get $$ q^{n+1}_i = q^n_i - u \Delta t  (\partial_x q)^n_i + u \Delta t  \Delta x (\partial^2_x q)^n_i + O(\Delta x^2)$$
-This is exactly the forward Euler applied to the modified PDE: $$ \partial_t q + u \partial_x q = \underbrace{u\Delta x \partial^2_x q}_{\text{emulates viscosity}}$$
+We substitute in the Taylor expansion of $q^n_{i-1} = q^n_i -  (\partial_x q)^n_i \Delta x + (\partial_{xx} q)^n_i \Delta x^2 / 2 + O(\Delta x^3)$
+We get $$ q^{n+1}_i = q^n_i - u \Delta t  (\partial_x q)^n_i + u \Delta t  \Delta x (\partial_{xx} q)^n_i + O(\Delta x^2)$$
+This is exactly the forward Euler applied to the modified PDE: $$ \partial_t q + u \partial_x q = \underbrace{u\Delta x \partial_{xx} q}_{\text{emulates viscosity}}$$
 This is called **Numerical diffusion(viscosity)**. It goes to 0 as $\Delta x$ shrinks. It is not good for inviscid fluid and we can't make this infinitely small.
 
 ### Reducing Numerical diffusion
@@ -32,12 +32,27 @@ Then $$ \begin{aligned}
      &+ (1-s^2 + (s^3-s)/2)q_i \\
      &+ (s+ (s^2-s^3)/2)q_{i+1} \\ 
      &+ (s^3/6-s/6) q_{i+2}
-\end{aligned}$$ 
-
-As we can see for this triangle initial signal moving to the left, after many time steps, cubic interpolation can still retain the sharp feature
+\end{aligned}$$
+As we can see for this triangle initial signal moving to the left, after many time steps, cubic interpolation can still retain the sharp feature.
+[[Chapter 3 - Advection Algorithms#Diffusion Interpolation Comparison Source]]
 
 ![[Pasted image 20261117211516.png]]
 
+In 2D/3D, we can do bicubic or tri-cubic interpolation, $q(s, t)$,  $q(s, t, r)$ respectively by contracting along x-axis, then y-axis, then z-axis.
+$$
+   \begin{aligned}
+	   q(s) &= \sum_{a=-1}^2 w_a(s)q_a \quad &\text{(1D)}\\
+	   q(s, t) &= \sum_{a=-1}^2\sum_{b=-1}^2 w_a(s)w_b(t)Q_{ab} \quad &\text{(2D)} \\
+	   q(s, t, r) &= \sum_{a=-1}^2\sum_{b=-1}^2\sum_{c=-1}^2 w_a(s) w_b(t)w_c(r)Q_{abc} \quad &\text{(2D)} 
+   \end{aligned}
+$$
+**Important**: Cubic interpolation has a negative dip but usually not to cause instability. If you find negative undesirable clamp it to 0.
+
+
+
+
+
+#### Diffusion Interpolation Comparison Source
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
