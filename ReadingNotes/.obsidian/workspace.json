@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Fluid Simulation For Computer Graphics/Chapter 2 - Overview of Numerical Simulation.md",
+                "file": "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chapter 2 - Overview of Numerical Simulation"
+              "title": "Chapter 3 - Advection Algorithms"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Fluid Simulation For Computer Graphics/Chapter 2 - Overview of Numerical Simulation.md",
+                "file": "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Fluid Simulation For Computer Graphics/Chapter 2 - Overview of Numerical Simulation.md",
+                "file": "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Fluid Simulation For Computer Graphics/Chapter 2 - Overview of Numerical Simulation.md",
+                "file": "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -190,10 +190,19 @@
   },
   "active": "822b0d9ebc1408a3",
   "lastOpenFiles": [
-    "Attachments/Pasted image 20261115171218.png",
+    "Attachments/Pasted image 20261117211516.png",
+    "Attachments/Pasted image 20261117211512.png",
+    "Attachments/Pasted image 20261117211301.png",
+    "Attachments/Pasted image 20261117211257.png",
+    "Attachments/Pasted image 20261117202321.png",
+    "Attachments/Pasted image 20261116234743.png",
+    "Attachments/Pasted image 20261116234510.png",
+    "Attachments/Pasted image 20261116231603.png",
     "Fluid Simulation For Computer Graphics/METADATA.md",
-    "Templates/Book Template.md",
+    "Fluid Simulation For Computer Graphics/Chapter 3 - Advection Algorithms.md",
     "Fluid Simulation For Computer Graphics/Chapter 2 - Overview of Numerical Simulation.md",
+    "Attachments/Pasted image 20261115171218.png",
+    "Templates/Book Template.md",
     "Fluid Simulation For Computer Graphics/Chapter 1 - The Equations of Fluids.md",
     "Fluid Simulation For Computer Graphics/Misc.md",
     "Books/Fluid Simulation For Computer Graphics.md",
